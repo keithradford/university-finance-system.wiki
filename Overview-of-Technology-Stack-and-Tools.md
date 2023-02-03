@@ -1,1 +1,27 @@
--- Insert Overview Here -- 
+The University Finance System is being implemented as a full-stack web application.
+
+## Frontend
+The frontend of the application is being developed using:
+* Typescript
+   * The main programming language
+* React
+   * The framework used to create the user interfaces
+* NextJS
+   * A specific framework for developing React applications
+
+The three put together allow us to develop a modern, server-side application. With this we can create a dynamic website that has easy integration with a backend to satisfy the needs of our clients.
+
+## Backend
+The backend of the application is being developed using:
+* tRPC
+   * The main framework to create a type-safe API
+* Prisma
+   * An Object-relational mapping (ORM) system
+* PostgreSQL
+   * The database management system
+
+These three tools allow for the simple creation of a backend. Using the ORM makes it simple to communicate securely between our API and database. Furthermore, these tools all integrate well with the frontend creating a streamlined full-stack development experience.
+
+## Additional Tools
+* 
+
