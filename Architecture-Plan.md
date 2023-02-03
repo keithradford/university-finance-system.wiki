@@ -1,1 +1,1 @@
---insert picture of architecture here--
+![](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Architecture.pdf)
