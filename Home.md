@@ -4,7 +4,18 @@ The purpose of this project is to improve the financial management system used b
 
 ## Project Motivator
 
-The University of Victoria has created a [request for proposal (RFP)](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Client%20Request%20For%20Proposal.pdf) to create a new financial management software. 
+The University of Victoria has created a [request for proposal (RFP)](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Client%20Request%20For%20Proposal.pdf) to create a new finance and accounting management system. Their desires were to have system that allows them to manage the financial operations of the university including budgeting, procurement and reporting.  
+
+Some of the requirements that UVic wanted satisfied with this new system is as follows:
+* Ability to log in and out into a personal account
+* Ability to view account term by term, see how much I have paid/what is owed
+* Being notified when payment deadline is approaching
+* Reporting and Analytics (term by term or year by year)
+* Automatically generated reports containing useful information (such as analytics)
+* Feature that allows users to budget
+* Permissions that regulate access to certain parts of the application
+
+
 
 ## Our Response
 
