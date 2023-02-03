@@ -8,4 +8,4 @@ The University of Victoria has created a [request for proposal (RFP)](https://gi
 
 ## Our Response
 
-We have created a [Requirements Document (RD)](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Requirements%20Document.pdf) to detail our response to this RFP which can be found under `Project-Documents/Requirements Document.pdf` in our repository. ...
+We have created a [Requirements Document (RD)](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Requirements%20Document.pdf) to detail our response to this RFP.
