@@ -4,8 +4,8 @@ The purpose of this project is to improve the financial management system used b
 
 ## Project Motivator
 
-The University of Victoria has created a request for proposal (RFP) which can be found under `Project-Documents/Client Request For Proposal.pdf` in our repository...
+The University of Victoria has created a [request for proposal (RFP)](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Client%20Request%20For%20Proposal.pdf) to create a new financial management software. 
 
 ## Our Response
 
-We have created a Requirements Document to detail our response to this RFP which can be found under `Project-Documents/Requirements Document.pdf` in our repository. ...
+We have created a [Requirements Document (RD)](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Requirements%20Document.pdf) to detail our response to this RFP which can be found under `Project-Documents/Requirements Document.pdf` in our repository. ...
