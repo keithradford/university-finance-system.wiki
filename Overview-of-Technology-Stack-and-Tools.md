@@ -1,4 +1,4 @@
-The University Finance System is being implemented as a full-stack web application.
+The University Finance System is being implemented as a full-stack web application. The following tools are important to use in order to satisfy the requirements clients.
 
 ## Frontend
 The frontend of the application is being developed using:
@@ -25,9 +25,14 @@ These three tools allow for the simple creation of a backend. Using the ORM make
 ## Additional Tools
 Some additional tools that will be used are:
 * VSCode IDE
-   * Modern and flexible coding environment that supports all development environments.
-   * VSCode Liveshare can enable collaboration among the team.
+   * Modern and flexible coding environment that supports all development environments
+   * VSCode Liveshare can enable collaboration among the team
 * Figma
-   * Used for mocking up medium to high fidelity user interfaces. 
+   * Used for mocking up medium to high fidelity user interfaces
+* Git/GitHub
+   * Used for version control of our codebase
+   * Used for CI/CD of the system
+* Discord
+   * Used for inter and intra company communication
 
 
