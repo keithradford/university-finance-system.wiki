@@ -23,5 +23,11 @@ The backend of the application is being developed using:
 These three tools allow for the simple creation of a backend. Using the ORM makes it simple to communicate securely between our API and database. Furthermore, these tools all integrate well with the frontend creating a streamlined full-stack development experience.
 
 ## Additional Tools
-* 
+Some additional tools that will be used are:
+* VSCode IDE
+   * Modern and flexible coding environment that supports all development environments.
+   * VSCode Liveshare can enable collaboration among the team.
+* Figma
+   * Used for mocking up medium to high fidelity user interfaces. 
+
 
