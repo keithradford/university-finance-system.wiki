@@ -1,5 +1,3 @@
 We have a couple plans for self software adaptation for this University Finance System. The first is to suggest scholarships, bursaries, and courses based on what the student is most eligible for. The feature would use machine learning algorithms to analyze a student's GPA, financial situation, and career goals to make personalized recommendations. This allows students to focus on their studies and minimize the time and effort spent on searching and selecting courses and financial tools. 
 
-The system will also recommend the student program advisement upon diverging from the suggested course schedule. 
-
 Finally, this software will be ran in a cloud environment which can scale and handle errors. This can be implemented with Amazon Web Services or Microsoft Azure Web Service to host the backend and Vercel to host the frontend. This will make the system much more robust and allow it to scale horizontally on its own.
