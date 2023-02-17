@@ -1,3 +1,4 @@
-![Architecture](https://user-images.githubusercontent.com/104735181/217962727-76597bcb-f10a-4925-948a-995a9f013dc5.png)
+![Architecture-updated](https://user-images.githubusercontent.com/104735181/219521672-40f83d9f-c0a4-4d4f-8858-d86f9e509633.jpg)
+
 
 The diagram above shows our planned architecture for the University Finance System. The Students will be using our Web Client (which is built with NextJs) to access our program. They will use UVic authentication to verify who they are and to access their account information. All other requests will be directed to our web service API. This API is being made with tRPC. This API will be the hub to interact with all the other services that our program needs to work. This includes UVics systems, a Third Party Payment Provider, and an Email Microservice. This Microservice serves to send emails to our users to remind them of upcoming payments. The API will also be connected to a central Postgres database that holds user information for the finance system.   
