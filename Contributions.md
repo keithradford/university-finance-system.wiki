@@ -11,6 +11,11 @@
 # A2
 ## Keith
 ## James
+* Writing Request for Changes for Dev Team
+* Making Changes to Requirements Document according to our Client
+* Updating Mental Model
+* Making the necessary changes on Github to account for these changes (in wiki and uploading documents)
+* Setting up contribution page
 ## Alex
 ## Naoya
 # A3
