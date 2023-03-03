@@ -16,6 +16,7 @@
 * Updating Mental Model
 * Making the necessary changes on Github to account for these changes (in wiki and uploading documents)
 * Setting up contribution page
+* Working on Reporting and Analytic Page of App
 ## Alex
 ## Naoya
 # A3
