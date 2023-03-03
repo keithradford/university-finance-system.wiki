@@ -7,6 +7,11 @@
 * Setting up Github Wiki Pages
 * Writing Wiki Page for Architecture, and Home
 ## Alex
+* Request for Proposal
+* Requirement Document
+* UI Designs
+* Installing Tailwind
+* Writing "Plans for continued Software Adaptation"
 ## Naoya
 # A2
 ## Keith
@@ -18,6 +23,11 @@
 * Setting up contribution page
 * Working on Reporting and Analytic Page of App
 ## Alex
+* Writing Request for Changes for Dev Team
+* Created Header
+* Created other useful components such as buttons, nav links, logos
+* Created a base layouts for pages
+* Created the budget page
 ## Naoya
 # A3
 ## Keith
