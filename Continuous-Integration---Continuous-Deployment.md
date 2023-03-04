@@ -10,4 +10,10 @@ The last step of the main CI workflow is building.
 ### Security Check
 ## Continuous Deployment (CD)
 ### Preview Builds
+Upon the creation of any pull request, a preview build is generated. Using the code changes in the pull request, the application is built and deployed to a temporarily generated URL. This allows reviewers to view the changes in a simulated environment without having to pull the branch and run it locally. Furthermore, since a local development environment can differ from how a production environment will function, the preview build allows for further testing by the developer.
+
+For more information on preview builds see the [Vercel docs](https://vercel.com/docs/concepts/deployments/preview-deployments).
 ### Deploy to Vercel
+After a pull request is approved and CI has passed, the code can be merged into the `main` branch. Upon the merging of the code, the deployment process automatically begins. The new state of the codebase is built, deployed, and served at https://university-finance-system.vercel.app/. Through code review and CI, deployments are well protected from receiving faulty changes. However, if we had additional resources, a staging environment would be ideal. This would allow the initial deployment to go through a final testing environment before being fully released to production.
+
+For more information on deployment see the [Vercel docs](https://university-finance-system.vercel.app/).
