@@ -1,4 +1,5 @@
 # CI/CD 
+This Wiki page contains a full breakdown of the University Finance System's CI/CD pipeline.
 ## Continuous Integration (CI)
 CI for our application is fully implemented via GitHub actions. This tool allows us to build custom workflows which directly integrate with GitHub. Since we are using GitHub for this project, it is the perfect choice for CI. The direct integration with GitHub means these workflows can be automatically run when pull requests are created, which is what is done. Therefore all contributed code must run through the CI pipeline before being deployed.
 ### Linting
