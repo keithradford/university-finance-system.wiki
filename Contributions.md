@@ -1,5 +1,11 @@
 # A1
 ## Keith
+* Request for Proposal
+* Requirement Document
+* Wrote Wiki page for "Overview of Technology Stack and Tools"
+* Created Architecture diagram
+* Configured GitHub repository
+* Initialized full codebase (Set up Next.js and tRPC)
 ## James
 * Request for Proposal
 * Requirement Document
@@ -15,6 +21,10 @@
 ## Naoya
 # A2
 ## Keith
+* Planning CI/CD pipeline
+* Configure Vercel for CD
+* Set up CI with GitHub workflows
+* Wrote Wiki page for CI/CD
 ## James
 * Writing Request for Changes for Dev Team
 * Making Changes to Requirements Document according to our Client
