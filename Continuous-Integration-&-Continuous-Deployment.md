@@ -5,7 +5,7 @@ CI for our application is fully implemented via GitHub actions. This tool allows
 ### Linting
 The first step of CI is linting. This is the process of checking code to ensure the code conforms to a standardized format. This keeps the code readable which increases maintainability of the project. If the code conforms to a format, every contributor will have a universal understanding of how code is formatted. Furthermore, it helps with security as it will raise a warning if there are `console.log`'s that have been forgotten.
 ### Unit Tests
-The next step for CI, is to run all unit tests. This is crucial as it verifies that any changes made to the code do not break it. When a pull request is made tests are run using Jest a JavaScript testing framework. All unit tests need to pass, to continue.
+The next step for CI, is to run all unit tests. This is crucial as it verifies that any changes made to the code do not break it. When a pull request is made tests are run using Jest a JavaScript testing framework. All unit tests need to pass to continue.
 ### Build
 The last step of the main CI workflow is building the web application. If the build is successful it will continue on to the next step. If it is not, an error will occur and will need to be resolved prior to continueing.
 ### Security Check
