@@ -19,6 +19,9 @@
 * Installing Tailwind
 * Writing "Plans for continued Software Adaptation"
 ## Naoya
+* Request for Proposal
+* Requirement Document
+* UI Designs
 # A2
 ## Keith
 * Planning CI/CD pipeline
@@ -39,6 +42,10 @@
 * Created a base layouts for pages
 * Created the budget page
 ## Naoya
+* Writing Request for Changes for Dev Team
+* Created Financial Statements page
+* Created component for course listing
+* Helped write wiki page for CI/CD
 # A3
 ## Keith
 ## James
