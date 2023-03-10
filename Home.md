@@ -24,6 +24,6 @@ We have created a [Requirements Document (RD) - updated](https://github.com/keit
 Some of the things we decided to focus on are: 
 * Creating an Easy to use Web Application
 * Sending User's email notifications for upcoming payments
-* ~~Allowing students to pay for their tuition through the web application~~ No longer applicable since the requested changes from the client
+* Allowing students to pay for their tuition through the web application, but this data will not be stored
 * Analyzing financial information from previous terms or years with easy to understand graphs
 * Tracks students OneCard funds
