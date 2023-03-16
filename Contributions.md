@@ -50,6 +50,8 @@
 ## Keith
 ## James
 * Wrote the Root Cause Analysis on the Wiki
+* Helped finish the Fish Bone Diagram
 * Helped write the GQM section on the wiki
+* Created the GQM Diagram
 ## Alex
 ## Naoya
