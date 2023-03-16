@@ -49,5 +49,7 @@
 # A3
 ## Keith
 ## James
+* Wrote the Root Cause Analysis on the Wiki
+* Helped write the GQM section on the wiki
 ## Alex
 ## Naoya
