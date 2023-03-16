@@ -1,10 +1,11 @@
-##G:
-To decrease confusion with client
+# Goal 1:
 
-##Q:
-Is everything filled out?
-Did we provide clear and concise choices?
+## Questions:
 
+### Metrics:
 
+# Goal 2:
 
-##M:
+## Questions:
+
+### Metrics:
