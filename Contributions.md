@@ -55,3 +55,7 @@
 * Created the GQM Diagram
 ## Alex
 ## Naoya
+* Helped make the Fish Bone Diagram
+* Helped make the GQM diagram
+* Filter Functionality on Financial Statements Page
+* Removed an Indent
