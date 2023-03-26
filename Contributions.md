@@ -48,6 +48,10 @@
 * Helped write wiki page for CI/CD
 # A3
 ## Keith
+* Implemented full tRPC backend
+* Created database, including production DB using Supabase
+* Redesigned landing page
+* Filmed video overview
 ## James
 * Wrote the Root Cause Analysis on the Wiki
 * Helped finish the Fish Bone Diagram
