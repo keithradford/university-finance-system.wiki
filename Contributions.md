@@ -58,6 +58,9 @@
 * Helped write the GQM section on the wiki
 * Created the GQM Diagram
 ## Alex
+* Implemented full tRPC backend
+* Integrated backend with frontend
+* Fleshed out the website with dynamic features
 ## Naoya
 * Helped make the Fish Bone Diagram
 * Helped make the GQM diagram
