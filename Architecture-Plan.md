@@ -1,10 +1,11 @@
-
+# Initial Plan
 ![Architecture](https://user-images.githubusercontent.com/104735181/222592345-d89a897a-262c-4ea1-a7a1-57aa43ba236b.png)
 
 
 
 The diagram above shows our planned architecture for the University Finance System. The Students will be using our Web Client (which is built with NextJs) to access our program. They will use UVic authentication to verify who they are and to access their account information. All other requests will be directed to our web service API. This API is being made with tRPC. This API will be the hub to interact with all the other services that our program needs to work. This includes UVics systems, a Third Party Payment Provider, and an Email Microservice. This Microservice serves to send emails to our users to remind them of upcoming payments. The API will also be connected to a central Postgres database that holds user information for the finance system.
 
+# Revised Plan
 This above was our original plan. Since then, we have received requests to make a number of changes. These requested changes along with the new Requirements Document can be seen in the Project Documents folder. Below you can see the change we made to our architecture. The main changes here are that we added an administrator user, who will be able to make changes to the system manually, and we removed the third party payment provider, as we have elected to not store payment information or process payments through this system. 
 
    
