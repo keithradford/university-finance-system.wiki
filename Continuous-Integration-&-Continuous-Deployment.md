@@ -19,3 +19,6 @@ For more information on preview builds see the [Vercel docs](https://vercel.com/
 After a pull request is approved and CI has passed, the code can be merged into the `main` branch. Upon the merging of the code, the deployment process automatically begins. The new state of the codebase is built, deployed, and served at https://university-finance-system.vercel.app/. Through code review and CI, deployments are well protected from receiving faulty changes. However, if we had additional resources, a staging environment would be ideal. This would allow the initial deployment to go through a final testing environment before being fully released to production.
 
 For more information on deployment see the [Vercel docs](https://university-finance-system.vercel.app/).
+
+## How it is Helping
+## Why These Tools?
