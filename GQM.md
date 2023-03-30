@@ -27,5 +27,7 @@ Have a dynamic front-end that reacts and updates to changes in the database as f
 8. Render Time (G2Q2)
 
 # Diagram
-Below is the Diagram Representation of above. 
-![GQM](https://user-images.githubusercontent.com/104735181/225774321-528dbb8f-4193-40ad-9c96-552f4238a9c4.png)
+Below are the Diagram Representations of above. 
+
+![GQM 1](https://user-images.githubusercontent.com/104735181/228986859-f4f25868-ecb1-48a3-9d48-1742338c208b.png)
+![GQM 2](https://user-images.githubusercontent.com/104735181/228986862-8a6e1c18-be53-4188-8bda-3e3876011e3d.png)
