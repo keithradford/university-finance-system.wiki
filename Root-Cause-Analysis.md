@@ -32,6 +32,6 @@ Within the requirements specification it is mentioned the application will be de
 The requirements document is missing information that basic security protocols will be taken to ensure the safety of the system. Whether this includes at the code, or deployment level. Furthermore, the safety of third party payment systems is not taken into account when deciding on what payment systems would be available.
 ### User Experience
 When making balancing security with user experience it is important to figure out the level of risk that is acceptable. Some of the security concerns regarding the automatic logout due to inactivity and third party payment systems are balancing user experience with risk. The client's risk appetite was less, therefore changing the requirements document to match their risk levels is important.
-#Diagram 2
+# Diagram 2
 ![FishBone Diagram 2](https://user-images.githubusercontent.com/46671961/229104903-d8590a1f-5ecc-420b-89d0-9e26c3f1b5e0.png)
 
