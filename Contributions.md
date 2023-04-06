@@ -69,5 +69,9 @@
 # A4
 ## Keith
 ## James
+* Helped decide on changes for the client
+* Updated the Architecture Model
+* Updated the Requirements Document
+* Wrote the Self Adaptation Page
 ## Alex
 ## Naoya
