@@ -19,11 +19,10 @@ Some of the requirements that UVic wanted satisfied with this new system is as f
 
 ## Our Response
 
-We have created a [Requirements Document (RD) - updated](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Requirements%20Document%20With%20Changes.pdf) to detail our response to this RFP. We decided not to design a solution for all of UVic's problems, but instead to focus in on designing a solution to address their students. 
+We have created a [Requirements Document (RD) - Finalized](https://github.com/keithradford/university-finance-system/blob/main/Project-Documents/Requirements%20Document%20Finalized%20.pdf) to detail our response to this RFP. We decided not to design a solution for all of UVic's problems, but instead to focus in on designing a solution to address their students. 
 
 Some of the things we decided to focus on are: 
 * Creating an Easy to use Web Application
-* Sending User's email notifications for upcoming payments
 * Allowing students to pay for their tuition through the web application, but this data will not be stored
 * Analyzing financial information from previous terms or years with easy to understand graphs
 * Tracks students OneCard funds
