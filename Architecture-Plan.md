@@ -12,3 +12,7 @@ This above was our original plan. Since then, we have received requests to make 
 ![Updated Architecutre](https://user-images.githubusercontent.com/104735181/222592322-c5de941a-e933-4808-ab75-60e7dac36f14.png)
 
 # Final Revision
+Below shows our final revision to our architecture model. The main change here was the removal of the external email server. 
+
+![Architecture](https://user-images.githubusercontent.com/104735181/230507249-676cdafd-60f4-45ba-852c-663f0b08fbc9.png)
+
