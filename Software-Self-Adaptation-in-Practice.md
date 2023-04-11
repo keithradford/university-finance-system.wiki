@@ -1,6 +1,6 @@
 Our system had a lot of self-adaptation throughout the whole of our project. This document is main to detail all the primary ways our project implemented self-adaptive methods.
 ## Vercel
-tbd
+We used Vercel a ton throughout the duration of this project. Vercel is a platform that allows us to host our application in the cloud. It provides various benefits to us that improve our applications self-adaptability. The primary one is that it allowed us to quickly deploy changes to a real environment to see where issues may lie. This was not just for our production environment, but also for our feature branches. Upon each pull request, a deployment would be created so we can see the deployed version of that code before we merge it. The benefit here for adaptability is that it makes our code more maintainable, and allows us to spend less time identifying bugs. 
 ## Next.js
-tbd
+Next.js is a very popular React Framework that serves to extend the core React features. This serves to assist in our applications self adaptation as it allows us to write code and structure our front-end in a more maintainable way. Because of this, it is easy for us to make changes to our front-end without much pain or disruption.
 
