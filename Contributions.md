@@ -72,6 +72,7 @@
 * Modified domain for client
 * Created GitHub issues
 * Made GitHub release
+* Fix filter button
 ## James
 * Helped decide on changes for the client
 * Updated the Architecture Model
