@@ -68,6 +68,10 @@
 * Removed an indent
 # A4
 ## Keith
+* Helped decide on changes for the client
+* Modified domain for client
+* Created GitHub issues
+* Made GitHub release
 ## James
 * Helped decide on changes for the client
 * Updated the Architecture Model
