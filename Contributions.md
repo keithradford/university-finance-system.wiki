@@ -75,3 +75,5 @@
 * Wrote the Self Adaptation Page
 ## Alex
 ## Naoya
+* Helped decide on changes for the client
+* Added export of the data as CSV
