@@ -72,13 +72,16 @@
 * Modified domain for client
 * Created GitHub issues
 * Made GitHub release
-* Fix filter button
 ## James
 * Helped decide on changes for the client
 * Updated the Architecture Model
 * Updated the Requirements Document
 * Wrote the Self Adaptation Page
 ## Alex
+* Loading states on frontend
+* Updated Landing Page
+* Change Pie Chart Title
+* Remove Search Name
 ## Naoya
 * Helped decide on changes for the client
 * Added export of the data as CSV
